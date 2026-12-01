@@ -88,10 +88,10 @@
       <!-- El contenedor se escala desde el centro de la tarjeta;
            así la figura crece sin "hundirse" en el papel. -->
       <a-entity class="contenedor-figura" scale="1 1 1">
-        <!-- Foto parada sobre la tarjeta. La foto es 3:4 (vertical), por eso
-             ancho 1 (igual que el marcador) y alto 1.333.
-             Se eleva la mitad del alto (0.667) para que su borde inferior toque el papel. -->
-        <a-image src="#foto-companero" position="0 0.667 0"
+        <!-- Foto acostada sobre la tarjeta (rotation -90 en X), como un sticker.
+             La foto es 3:4: ancho 1 (igual que el marcador) y alto 1.333.
+             Se eleva solo 0.01 para que no parpadee al mezclarse con el papel. -->
+        <a-image src="#foto-companero" position="0 0.01 0" rotation="-90 0 0"
                  width="1" height="1.333"></a-image>
       </a-entity>
     </a-marker>
